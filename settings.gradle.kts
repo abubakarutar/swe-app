@@ -1,1 +1,1 @@
-rootProject.name = "gitbro"
+rootProject.name = "swe-app"
